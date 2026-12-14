@@ -1,3 +1,38 @@
+# Deep Learning for Autonomous Vehicles
+
+**Vehicle trajectory prediction · EPFL course project · Spring 2025**
+
+This repository presents a team project I worked on during my Robotics Master's studies at EPFL. We explored how deep-learning models can predict future vehicle trajectories from images and motion history.
+
+This is a fork of the [original shared repository](https://github.com/vita-student-projects/DLAV_Project_Ammann_Crugnola), with a summary of the project and my contribution below.
+
+## Project overview
+
+The prediction model combines two sources of information:
+
+- **Images**, processed with a ResNet18 image encoder.
+- **Motion history**, processed with an LSTM to represent temporal information.
+
+We implemented and trained the models in **Python with PyTorch**, comparing different configurations and training choices. With a limited number of training samples, an important part of the project was finding a useful balance between model capacity and generalization.
+
+## My contribution — Florian Ammann
+
+My work within the team included:
+
+- Contributing to the implementation and training of PyTorch trajectory-prediction models combining image and motion inputs.
+- Comparing model architectures and experimenting with data augmentation and regularization.
+- Evaluating model performance to understand the effects of these choices, particularly with limited training data.
+
+## What I took from the project
+
+I particularly enjoyed the experimental side: changing a model or its training setup, examining the results, and deciding what to try next. The project gave me practical experience with multimodal learning and the trade-offs involved in training models on a small dataset.
+
+## Technologies
+
+**Python · PyTorch · ResNet18 · LSTM · Data augmentation · Regularization**
+
+
+
 # DLAV Project
 
 ## Milestone 1 hand-in:
